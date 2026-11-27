@@ -98,7 +98,11 @@ def assistant() -> FileResponse:
     """Page de chat en plein écran : le bouton « Aide » du site pointe vers cette adresse."""
     return FileResponse(RACINE / "web" / "assistant.html")
 
+from fastapi.responses import RedirectResponse
 
+@app.get("/", include_in_schema=False)
+def accueil():
+    return RedirectResponse("/assistant")
 @app.get("/demo", include_in_schema=False)
 def demo() -> FileResponse:
     return FileResponse(RACINE / "demo" / "index.html")

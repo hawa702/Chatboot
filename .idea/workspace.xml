@@ -5,21 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5e0f7527-8648-40a3-8905-c8d01a0f9fb9" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/chatbot-demarches.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/engine.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/knowledge_base.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/demo/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_engine.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web/assistant.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/widget/chatbot-widget.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,23 +24,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.1358418578157572" />
-      <entry key="MS500" value="1.6708211124411307" />
-      <entry key="S2" value="1.9050064628829055" />
-      <entry key="S5" value="1.9608614350465094" />
-      <entry key="S10" value="1.9815859737771415" />
-      <entry key="S30" value="2.6138161894723035" />
-      <entry key="S60" value="5.059108744156972" />
-      <entry key="M2" value="9.549313776390262" />
-      <entry key="M5" value="17.785991309029335" />
-      <entry key="M10" value="23.637047359612477" />
-      <entry key="M15" value="26.26886463446662" />
-      <entry key="M30" value="29.358747656617" />
-      <entry key="H1" value="31.10388823838252" />
-      <entry key="H2" value="32.03218087905444" />
-      <entry key="H4" value="32.51103335902158" />
-      <entry key="D1" value="32.9177930876059" />
-      <entry key="W1" value="32.98823857378387" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.00000004423865" />
+      <entry key="S5" value="1.0017323687241277" />
+      <entry key="S10" value="1.0588552946757799" />
+      <entry key="S30" value="1.6233642354496656" />
+      <entry key="S60" value="2.3518445565481274" />
+      <entry key="M2" value="4.573234435615333" />
+      <entry key="M5" value="12.450238540666978" />
+      <entry key="M10" value="20.31646687950912" />
+      <entry key="M15" value="24.364614805350538" />
+      <entry key="M30" value="29.485507762071837" />
+      <entry key="H1" value="32.54482847748846" />
+      <entry key="H2" value="34.219592562367204" />
+      <entry key="H4" value="35.09614730189922" />
+      <entry key="D1" value="35.847423265349356" />
+      <entry key="W1" value="35.97815542876246" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -76,23 +62,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.03796801215903" />
-      <entry key="MS500" value="1.6409795711304616" />
-      <entry key="S2" value="1.896442844792689" />
-      <entry key="S5" value="1.9573307863399974" />
-      <entry key="S10" value="1.9797990785780963" />
-      <entry key="S30" value="2.6126821970065066" />
-      <entry key="S60" value="5.057455143086413" />
-      <entry key="M2" value="9.547360539607773" />
-      <entry key="M5" value="17.784185153141255" />
-      <entry key="M10" value="23.635736614887097" />
-      <entry key="M15" value="26.26786410071212" />
-      <entry key="M30" value="29.358171715872853" />
-      <entry key="H1" value="31.103578637346804" />
-      <entry key="H2" value="32.03202029160634" />
-      <entry key="H4" value="32.51095156839955" />
-      <entry key="D1" value="32.91777924354068" />
-      <entry key="W1" value="32.98823659080302" />
+      <entry key="MS100" value="0.1961460244741877" />
+      <entry key="MS500" value="0.721964597761248" />
+      <entry key="S2" value="0.9217836407291833" />
+      <entry key="S5" value="0.9696761601597341" />
+      <entry key="S10" value="1.0426432665116268" />
+      <entry key="S30" value="1.6177542043817916" />
+      <entry key="S60" value="2.3488814950438552" />
+      <entry key="M2" value="4.571335757858014" />
+      <entry key="M5" value="12.448658072283536" />
+      <entry key="M10" value="20.31519944342081" />
+      <entry key="M15" value="24.363597171650667" />
+      <entry key="M30" value="29.484886740014684" />
+      <entry key="H1" value="32.54448380694614" />
+      <entry key="H2" value="34.21941078980135" />
+      <entry key="H4" value="35.09605393454981" />
+      <entry key="D1" value="35.84740734872155" />
+      <entry key="W1" value="35.97815314611048" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -111,7 +97,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
