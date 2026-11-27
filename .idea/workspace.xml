@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5e0f7527-8648-40a3-8905-c8d01a0f9fb9" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/chatbot-demarches.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/engine.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/knowledge_base.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/demo/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_engine.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web/assistant.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/widget/chatbot-widget.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="11" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.1358418578157572" />
+      <entry key="MS500" value="1.6708211124411307" />
+      <entry key="S2" value="1.9050064628829055" />
+      <entry key="S5" value="1.9608614350465094" />
+      <entry key="S10" value="1.9815859737771415" />
+      <entry key="S30" value="2.6138161894723035" />
+      <entry key="S60" value="5.059108744156972" />
+      <entry key="M2" value="9.549313776390262" />
+      <entry key="M5" value="17.785991309029335" />
+      <entry key="M10" value="23.637047359612477" />
+      <entry key="M15" value="26.26886463446662" />
+      <entry key="M30" value="29.358747656617" />
+      <entry key="H1" value="31.10388823838252" />
+      <entry key="H2" value="32.03218087905444" />
+      <entry key="H4" value="32.51103335902158" />
+      <entry key="D1" value="32.9177930876059" />
+      <entry key="W1" value="32.98823857378387" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.03796801215903" />
+      <entry key="MS500" value="1.6409795711304616" />
+      <entry key="S2" value="1.896442844792689" />
+      <entry key="S5" value="1.9573307863399974" />
+      <entry key="S10" value="1.9797990785780963" />
+      <entry key="S30" value="2.6126821970065066" />
+      <entry key="S60" value="5.057455143086413" />
+      <entry key="M2" value="9.547360539607773" />
+      <entry key="M5" value="17.784185153141255" />
+      <entry key="M10" value="23.635736614887097" />
+      <entry key="M15" value="26.26786410071212" />
+      <entry key="M30" value="29.358171715872853" />
+      <entry key="H1" value="31.103578637346804" />
+      <entry key="H2" value="32.03202029160634" />
+      <entry key="H4" value="32.51095156839955" />
+      <entry key="D1" value="32.91777924354068" />
+      <entry key="W1" value="32.98823659080302" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3MgBKG3LVZ00y6YuOb85gD5qeI7" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-63390994e64e-intellij.indexing.shared.core-IU-262.8665.258" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.8665.258" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5e0f7527-8648-40a3-8905-c8d01a0f9fb9" name="Changes" comment="" />
+      <created>1795762287884</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795762287884</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

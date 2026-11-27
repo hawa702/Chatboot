@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+questions_sans_reponse.jsonl
+.env

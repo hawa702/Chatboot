@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "version": "0.1",
+    "avertissement": "Informations indicatives à valider par le service concerné. Aucune décision administrative n’est prise par cet assistant.",
+    "contact_humain": "Rapprochez-vous du service concerné ou du secrétariat de votre établissement (coordonnées à renseigner par le groupe).",
+    "note_groupe": "Les champs mis à null (delais, frais, conditions) ne sont volontairement PAS renseignés : le chatbot répondra qu’il n’a pas d’information fiable. Remplissez-les uniquement avec des informations validées."
+  },
+  "termes_ambigus": {
+    "bourse": ["bourse", "bourse_sociale", "aide_sociale"],
+    "inscription": ["inscription", "inscription_administrative"],
+    "social": ["bourse_sociale", "aide_sociale"],
+    "sociale": ["bourse_sociale", "aide_sociale"],
+    "aide": ["aide_sociale", "bourse_sociale"]
+  },
+  "demarches": [
+    {
+      "id": "attestation_reussite",
+      "nom": "Attestation de réussite",
+      "service": "Service de la scolarité",
+      "description": "L’attestation de réussite est un document qui atteste que vous avez réussi une formation, un semestre ou une année.",
+      "etapes": [
+        "Adressez-vous au service de la scolarité de votre département ou UFR.",
+        "Remplissez la demande d’attestation de réussite.",
+        "Joignez les informations et pièces demandées.",
+        "Attendez le traitement de votre demande, puis retirez votre attestation."
+      ],
+      "pieces": [
+        "Pièce d’identité",
+        "Carte d’étudiant ou numéro d’étudiant",
+        "Informations sur la formation concernée (niveau, année universitaire)"
+      ],
+      "delais": null,
+      "frais": null,
+      "conditions": null,
+      "generique": false,
+      "voir_aussi": ["releve_notes"],
+      "mots_cles": ["attestation", "attestation de réussite", "attestation de succès", "certificat de réussite", "attestation de diplôme", "preuve de réussite"],
+      "exemples": [
+        "Je veux une attestation de réussite",
+        "Comment obtenir une attestation de réussite ?",
+        "J’ai besoin d’une attestation de réussite pour mon dossier",
+        "Je voudrais un document qui prouve que j’ai réussi mon année",
+        "attestation de réussite licence",
+        "Où demander mon attestation ?"
+      ]
+    },
+    {
+      "id": "releve_notes",
+      "nom": "Relevé de notes",
+      "service": "Service de la scolarité",
+      "description": "Le relevé de notes récapitule vos notes et résultats pour un semestre ou une année.",
+      "etapes": [
+        "Adressez-vous au service de la scolarité de votre département ou UFR.",
+        "Précisez le semestre ou l’année universitaire concernés.",
+        "Remplissez la demande de relevé de notes.",
+        "Attendez le traitement de votre demande, puis retirez votre relevé."
+      ],
+      "pieces": [
+        "Pièce d’identité",
+        "Carte d’étudiant ou numéro d’étudiant",
+        "Semestre ou année universitaire concernés"
+      ],
+      "delais": null,
+      "frais": null,
+      "conditions": null,
+      "generique": false,
+      "voir_aussi": ["attestation_reussite"],
+      "mots_cles": ["relevé de notes", "relevé", "notes", "résultats", "bulletin de notes", "mes notes", "transcript"],
+      "exemples": [
+        "Je veux mon relevé de notes",
+        "Comment obtenir un relevé de notes ?",
+        "Je cherche mes notes du semestre",
+        "J’ai besoin de mes résultats de l’année dernière",
+        "demande de relevé de notes",
+        "Où retirer mon relevé ?"
+      ]
+    },
+    {
+      "id": "inscription",
+      "nom": "Inscription",
+      "service": "Service de la scolarité / service des inscriptions",
+      "description": "L’inscription est la première étape pour intégrer une formation de l’université : constitution et dépôt du dossier d’inscription.",
+      "etapes": [
+        "Renseignez-vous sur la formation visée et ses conditions d’accès.",
+        "Constituez votre dossier d’inscription (en ligne ou au service concerné, selon la procédure en vigueur).",
+        "Déposez votre dossier avec les pièces demandées.",
+        "Attendez la validation de votre dossier. Après validation, vous pourrez passer à l’inscription administrative."
+      ],
+      "pieces": [
+        "Pièce d’identité",
+        "Acte de naissance",
+        "Diplôme du baccalauréat ou dernier diplôme obtenu",
+        "Photos d’identité"
+      ],
+      "delais": null,
+      "frais": null,
+      "conditions": null,
+      "generique": true,
+      "voir_aussi": ["inscription_administrative"],
+      "mots_cles": ["inscription", "s’inscrire", "m’inscrire", "inscrire", "pré-inscription", "préinscription", "nouvelle inscription", "première inscription", "intégrer l’université", "dossier d’inscription", "admission"],
+      "exemples": [
+        "Je veux m’inscrire à l’université",
+        "Comment m’inscrire dans une formation ?",
+        "Je souhaite faire ma première inscription",
+        "Quelles sont les étapes pour s’inscrire ?",
+        "dossier d’inscription université",
+        "Je suis nouveau bachelier, comment m’inscrire ?"
+      ]
+    },
+    {
+      "id": "inscription_administrative",
+      "nom": "Inscription administrative",
+      "service": "Service de la scolarité / service des inscriptions",
+      "description": "L’inscription administrative est l’étape qui officialise votre statut d’étudiant une fois votre dossier accepté ou lorsque vous renouvelez votre année.",
+      "etapes": [
+        "Présentez-vous au service chargé des inscriptions administratives pendant la période prévue.",
+        "Faites vérifier votre dossier et vos pièces.",
+        "Effectuez les formalités demandées (par exemple le paiement des droits, s’ils sont exigés).",
+        "Récupérez votre certificat d’inscription ou votre carte d’étudiant."
+      ],
+      "pieces": [
+        "Pièce d’identité",
+        "Preuve d’admission ou d’inscription (ancien étudiant : carte ou certificat de l’année précédente)",
+        "Justificatif de paiement, s’il est exigé",
+        "Photos d’identité"
+      ],
+      "delais": null,
+      "frais": null,
+      "conditions": null,
+      "generique": false,
+      "voir_aussi": ["inscription"],
+      "mots_cles": ["inscription administrative", "réinscription", "ré-inscription", "inscription annuelle", "certificat d’inscription", "carte d’étudiant", "renouveler mon inscription", "inscription pédagogique"],
+      "exemples": [
+        "Je veux faire mon inscription administrative",
+        "Comment se réinscrire pour la nouvelle année ?",
+        "Comment fonctionne l’inscription administrative ?",
+        "Je dois renouveler mon inscription",
+        "Où faire l’inscription administrative ?",
+        "J’ai besoin de mon certificat d’inscription"
+      ]
+    },
+    {
+      "id": "bourse",
+      "nom": "Bourse d’études",
+      "service": "Service des bourses",
+      "description": "La bourse d’études est une aide financière destinée à soutenir les étudiants dans leurs études.",
+      "etapes": [
+        "Renseignez-vous sur les conditions et la période de dépôt des demandes auprès du service des bourses.",
+        "Constituez votre dossier de demande de bourse.",
+        "Déposez votre dossier auprès du service des bourses.",
+        "Suivez l’avancement de votre demande et fournissez les compléments si on vous les demande."
+      ],
+      "pieces": [
+        "Pièce d’identité",
+        "Certificat d’inscription ou de scolarité",
+        "Relevé de notes",
+        "Formulaire de demande de bourse"
+      ],
+      "delais": null,
+      "frais": null,
+      "conditions": null,
+      "generique": true,
+      "voir_aussi": ["bourse_sociale", "aide_sociale"],
+      "mots_cles": ["bourse", "bourse d’études", "bourse d’étude", "bourse universitaire", "demande de bourse", "allocation d’études", "financement des études"],
+      "exemples": [
+        "Je souhaite faire une demande de bourse",
+        "Comment obtenir une bourse d’études ?",
+        "Je voudrais une bourse universitaire",
+        "Comment déposer mon dossier de bourse ?",
+        "Je cherche un financement pour mes études",
+        "bourse d’études université"
+      ]
+    },
+    {
+      "id": "bourse_sociale",
+      "nom": "Bourse sociale",
+      "service": "Service des bourses / service social",
+      "description": "La bourse sociale est une aide destinée aux étudiants dont la situation sociale ou familiale justifie un soutien.",
+      "etapes": [
+        "Renseignez-vous sur les conditions et la période de dépôt auprès du service des bourses ou du service social.",
+        "Constituez votre dossier avec les justificatifs de votre situation sociale ou familiale.",
+        "Déposez votre dossier auprès du service concerné.",
+        "Suivez l’avancement de votre demande et fournissez les compléments si on vous les demande."
+      ],
+      "pieces": [
+        "Pièce d’identité",
+        "Certificat d’inscription ou de scolarité",
+        "Justificatifs de la situation sociale ou familiale (selon les consignes du service)",
+        "Formulaire de demande de bourse sociale"
+      ],
+      "delais": null,
+      "frais": null,
+      "conditions": null,
+      "generique": false,
+      "voir_aussi": ["bourse", "aide_sociale"],
+      "mots_cles": ["bourse sociale", "bourse sur critères sociaux", "bourse de solidarité", "aide financière sociale", "bourse pour étudiant en difficulté"],
+      "exemples": [
+        "Je veux faire une demande de bourse sociale",
+        "Comment obtenir la bourse sociale ?",
+        "Ma famille a de faibles revenus, puis-je demander une bourse sociale ?",
+        "Quels documents pour la bourse sociale ?",
+        "bourse sociale étudiant",
+        "Je voudrais déposer un dossier de bourse sociale"
+      ]
+    },
+    {
+      "id": "aide_sociale",
+      "nom": "Aide sociale",
+      "service": "Service social",
+      "description": "L’aide sociale est un soutien ponctuel pour un étudiant confronté à une difficulté particulière (par exemple logement, santé ou situation familiale).",
+      "etapes": [
+        "Prenez contact avec le service social.",
+        "Exposez votre situation à un agent du service.",
+        "Fournissez les justificatifs demandés.",
+        "Attendez l’examen de votre demande : la décision relève du service concerné."
+      ],
+      "pieces": [
+        "Pièce d’identité",
+        "Certificat d’inscription ou de scolarité",
+        "Justificatifs de la difficulté rencontrée (selon la situation)"
+      ],
+      "delais": null,
+      "frais": null,
+      "conditions": null,
+      "generique": false,
+      "voir_aussi": ["bourse_sociale", "bourse"],
+      "mots_cles": ["aide sociale", "aide ponctuelle", "aide d’urgence", "secours", "service social", "difficulté sociale", "soutien social", "aide pour étudiant en difficulté"],
+      "exemples": [
+        "Je voudrais demander une aide sociale",
+        "Comment obtenir l’aide sociale ?",
+        "J’ai une difficulté financière urgente, qui peut m’aider ?",
+        "Je suis en difficulté, quelle aide existe pour les étudiants ?",
+        "aide sociale étudiant",
+        "Comment faire une demande d’aide sociale ?"
+      ]
+    }
+  ]
+}
